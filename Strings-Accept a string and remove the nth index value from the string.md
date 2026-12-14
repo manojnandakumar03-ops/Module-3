@@ -14,9 +14,57 @@ To write a Python program that accepts a string and removes the character at a s
 7. After the loop, return the modified string `a`.
 8. Print the final result.
 
+
+
+
+
 ## 💻 Program
-Add Code Here
+```
+def remove(string):
+    n = int(input("Enter the index to remove: "))
+    a = ""
+    for i in range(len(string)):
+        if i != n:
+            a = a + string[i]
+    return a
+
+s = input("Enter a string: ")
+print("Modified string:", remove(s))
+```
 
 ## Output
+```
+Enter a string: Python
+Enter the index to remove: 2
+Modified string: Pyhon
+```
 
 ## Result
+```python
+def remove(string):
+    n = int(input("Enter the index to remove: "))
+    a = ""
+    for i in range(len(string)):
+        if i != n:
+            a = a + string[i]
+    return a
+
+s = input("Enter a string: ")
+print("Modified string:", remove(s))
+```
+
+**Sample output:**
+
+```
+Enter a string: Python
+Enter the index to remove: 2
+Modified string: Pyhon
+```
+
+**Result:**
+
+Thus, the Python program to remove the character at a specified index from a string was successfully written, giving the output `Pyhon` for the string `Python` and index `2`.
+
+Indexing starts at `0`, so index `2` removes the third character. An index outside the string, including a negative one, leaves the string unchanged.
+
+
